@@ -2,12 +2,12 @@
 
 <div id="lister" style="font-size: large; float: right;">
     <a href="/show/listing/jamf/jamf" title="List">
-        <i class="btn btn-default tab-btn fa fa-list"></i>
+        <i></i>
     </a>
 </div>
 <div id="report_btn" style="font-size: large; float: right;">
     <a href="/show/report/jamf/jamf" title="Report">
-        <i class="btn btn-default tab-btn fa fa-th"></i>
+        <i></i>
     </a>
 </div>
 <h2>
@@ -506,7 +506,7 @@ $(document).on('appReady', function(e, lang) {
             
             // Generate buttons and tabs with standard tooltips
             $('#jamf_view_in').html('<a class="btn btn-default btn-sm" target="_blank" href="'+jamf_server+'/computers.html?id='+data['jamf_id']+'&o=r&v=inventory" title="Open in Jamf Pro"><i class="fa fa-external-link"></i> '+i18n.t("jamf.view_in_jamf")+'</a>'); // View in Jamf button
-            $('#jamf_general_button').html('<i class="fa fa-info-circle"></i>&nbsp;&nbsp;&nbsp;'+i18n.t("jamf.general")).attr('title', 'View general information'); // General tab
+            $('#jamf_general_button').html('&nbsp;&nbsp;&nbsp;'+i18n.t("jamf.general")).attr('title', 'View general information'); // General tab
             $('#jamf_hardware_button').html('<i class="fa fa-desktop"></i>&nbsp;&nbsp;&nbsp;'+i18n.t("hardware.hardware")).attr('title', 'View hardware information'); // Hardware tab
             $('#jamf_userlocation_button').html('<i class="fa fa-building"></i>&nbsp;&nbsp;&nbsp;'+i18n.t("jamf.userlocation")).attr('title', 'View user and location information'); // User Location tab
             $('#jamf_purchasing_button').html('<i class="fa fa-money"></i>&nbsp;&nbsp;&nbsp;'+i18n.t("jamf.purchasing")).attr('title', 'View purchasing information'); // Purchasing tab
